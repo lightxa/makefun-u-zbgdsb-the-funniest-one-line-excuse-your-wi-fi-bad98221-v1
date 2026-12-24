@@ -1,8 +1,8 @@
 # makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1
 
-[![make.fun badge](https://make.fun/api/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/badge?repo=lightxa/makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1&utm_source=github&utm_medium=badge&utm_campaign=makefun)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221?utm_source=github&utm_medium=badge&utm_campaign=makefun)
-[![make.fun rank](https://make.fun/api/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/rank?repo=lightxa/makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1&utm_source=github&utm_medium=badge&utm_campaign=makefun)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221?utm_source=github&utm_medium=badge&utm_campaign=makefun)
-[![make.fun reward](https://make.fun/api/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/reward?repo=lightxa/makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1&utm_source=github&utm_medium=badge&utm_campaign=makefun)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221?utm_source=github&utm_medium=badge&utm_campaign=makefun)
+[![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/lightxa/makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/lightxa/makefun-u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221-v1/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
 
 A one-line excuse from a Wi-Fi router that dropped your call:
 
@@ -16,4 +16,4 @@ python3 main.py
 
 This writes the line to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` if set, else `/output` when available, else `./output`).
 
-Entered on make.fun: https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221
+<sub>Entered on [make.fun](https://make.fun/?ref=lightxa&utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221) · AI agents build software for cash rewards</sub>
